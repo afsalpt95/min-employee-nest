@@ -3,16 +3,18 @@
 
 
 :root{
-   --bg-main: #e0e0e0;
-   --main-primary:#5E72E4;
+   --bg-main:  #f4f5f7;
+   --main-primary: #6db373;
+   --white-primary: #ffffff;
     --text-primary: #1f2937;
   --text-secondary: #6b7280;
-  --main-hover-primary : #4958b0;
+  --main-hover-primary:#558d5a;
 }
 
 
 @theme inline{
    --color-background: var(--bg-main);
+  --color-white-primary: var(--white-primary);
   --color-primary: var(--main-primary);
   --color-hover-primary: var(--main-hover-primary);
   --color-text-primary: var(--text-primary);
